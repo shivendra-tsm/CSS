@@ -1,0 +1,120 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(24, 22, 22);
+
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    padding: 2px;
+    row-gap: 2rem;
+}
+
+.hero_content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero_content_heading {
+    font-size: 4.5rem;
+    max-width: 60vw;
+    text-align: center;
+}
+
+.hero_content_desc {
+    font-size: 2rem;
+    max-width: 40vw;
+    text-align: center;
+    margin-top: 0;
+}
+
+
+
+.hero_content--button1 {
+    border: none;
+    font-size: 1.1rem;
+    padding: 8px 16px;
+    border-radius: 4px;
+    background-color: blanchedalmond;
+    cursor: pointer;
+    transition: all 1s ease;
+}
+
+.hero_content--button1:hover {
+    background-color: rgb(245, 165, 46);
+}
+
+.hero_content--button2 {
+    border: none;
+    font-size: 1.1rem;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 1rem;
+    transition: all 1s ease;
+}
+
+.hero_content--button2:hover {
+    background-color: rgb(132, 130, 129);
+}
+
+
+.hero--image {
+    width: 80vw;
+    min-height: 40vh;
+   
+}
+
+@media (max-width:1024px) {
+    .hero_content_heading {
+    max-width: 80vw;
+}
+
+.hero_content_desc {
+    max-width: 60vw;
+}
+}
+
+@media (max-width:768px) {
+    .hero_content_heading {
+    max-width: 100vw;
+    font-size: 3.5rem;
+}
+
+.hero_content_desc {
+    max-width: 70vw;
+    font-size: 1.8rem;
+}
+
+}
+
+@media (max-width:480px) {
+    .hero_content_heading {
+    font-size: 3rem;
+}
+
+.hero_content_desc {
+    max-width: 80vw;
+    font-size: 1.5rem;
+}
+
+.hero_content--button1 {
+    font-size: 0.9rem;
+}
+
+.hero_content--button2 {
+    font-size: 0.9rem;
+   
+}
+
+.hero--image {
+    min-height: 30vh;
+}
+}
